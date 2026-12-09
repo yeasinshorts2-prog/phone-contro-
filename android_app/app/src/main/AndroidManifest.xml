@@ -9,7 +9,7 @@
         android:allowBackup="true"
         android:label="PC Remote Control"
         android:usesCleartextTraffic="true"
-        android:theme="@style/Theme.MaterialComponents.DayNight.DarkActionBar">
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
 
         <activity
             android:name=".MainActivity"
