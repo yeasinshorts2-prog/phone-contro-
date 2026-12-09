@@ -10,9 +10,7 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
 
-import androidx.appcompat.app.AppCompatActivity;
-
-public class MainActivity extends AppCompatActivity {
+public class MainActivity extends Activity {
     private static final int REQUEST_MEDIA_PROJECTION = 1001;
     private MediaProjectionManager projectionManager;
     private EditText etIpAddress;
