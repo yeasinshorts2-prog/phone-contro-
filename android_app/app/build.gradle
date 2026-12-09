@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace 'com.remote.control'
-    compileSdk 33
+    compileSdk 34
 
     defaultConfig {
         applicationId "com.remote.control"
